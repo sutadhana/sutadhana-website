@@ -12,7 +12,7 @@
   try {
     var ua = navigator.userAgent, apple = document.getElementById('dana-apple');
     var canApple = (window.ApplePaySession && ApplePaySession.canMakePayments && ApplePaySession.canMakePayments()) ||
-                   /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+                   /iPhone|iPad|iPod|Macintosh/.test(ua);
     if (apple && canApple) apple.hidden = false;
   } catch (e) {}
 
