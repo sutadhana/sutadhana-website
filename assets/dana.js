@@ -1,7 +1,7 @@
 /* SUTA-DHANA — dāna by debit/credit card (no PayPal account needed) or PayPal.
-   Uses PayPal's JS SDK with Mor's live PayPal Client ID (public by design). */
+   Uses PayPal's JS SDK with Mor's live PayPal Client ID (Business app "Websites", Dec 2026) (public by design). */
 (function () {
-  var CLIENT_ID = 'AZSqotWXh6a0ATWHtY_7oaVEDx2R3dNETw83_TPIpnGJSPAW19NnAQab1lVDVM5cLMCzXzjSccZzgtKX';
+  var CLIENT_ID = 'BAAlWsQpqh8MRGsZyd4LVq0gELdybuYSdWsv3zzx7hGm8l8BNN5a6UMdz66sGFAyd7as3pla7mTCZ7bXfM';
   var NOTIFY_KEY = '1c648618-77d0-4e7e-a533-900ff958d552';
   var box = document.getElementById('dana-buttons'), msg = document.querySelector('.dana-msg'),
       other = document.getElementById('dana-other'), btns = document.querySelectorAll('[data-amt]'), chosen = '50';
