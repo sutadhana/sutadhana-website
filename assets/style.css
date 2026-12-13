@@ -210,3 +210,10 @@ br.m { display: none; }
   blockquote { font-size: 17px; letter-spacing: .02em; }
   blockquote[lang="pi"] { font-size: 16px; }
 }
+
+/* links that open in a new tab: a small arrow-out-of-box icon */
+.ext-ic { display: inline-block; margin-left: 5px; vertical-align: 1px; opacity: .75; }
+a:hover .ext-ic { opacity: 1; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* phones: the six tabs wrap as 3 · 1 · 2, so no tab is left alone at the end */
+@media (max-width: 760px) { nav li:nth-child(4) { flex-basis: 100%; } }
